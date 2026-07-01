@@ -67,13 +67,12 @@ This directory contains documentation related to the YiNet **Toolkit** module, w
 
 The `TableS3_Influenza_Case_Studies.xlsx` file contains complete analytical results for the 120-case influenza proof-of-concept study:
 
-- **Table S12**: Top 30 herbs identified by Formula Miner (甘草/桔梗/黄芩/连翘/金银花/杏仁/柴胡/茯苓/陈皮 etc.)
-- **Table S13**: Top 10 similar formulas (清气化毒饮, 透解祛瘟颗粒, 柴银口服液, 小儿肺热咳喘口服液 etc.)
-- **Table S14**: Co-regulatory targets of 16 TCM herbs and influenza
-- **Table S15**: Protein-coding gene target prediction scores (CD86, FCER2, MAPK14, NRAS, RXRA, VTN, IL2)
-- **Table S16**: GO enrichment results (RIG-I-like receptor, JAK-STAT, Toll-like receptor signaling)
-- **Table S17**: KEGG enrichment results (NOD-like receptor, PI3K-Akt, MAPK signaling)
-
+- **Table S3-1**: Top 30 herbs identified by Formula Miner (甘草/桔梗/黄芩/连翘/金银花/杏仁/柴胡/茯苓/陈皮 etc.)
+- **Table S3-2**: Top 10 similar formulas (清气化毒饮, 透解祛瘟颗粒, 柴银口服液, 小儿肺热咳喘口服液 etc.)
+- **Table S3-3**: Co-regulatory targets of 16 TCM herbs and influenza
+- **Table S3-4**: Protein-coding gene target prediction scores
+- **Table S3-5**: GO enrichment results
+- **Table S3-6**: KEGG enrichment results
 ## Algorithm Formulations
 
 All mathematical formulations are detailed in `The Algorithm Formulation Involved in the YiNet.pdf`, including:
