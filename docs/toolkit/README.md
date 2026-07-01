@@ -7,7 +7,7 @@ This directory contains documentation related to the YiNet **Toolkit** module, w
 | File | Description |
 |------|-------------|
 | `The Algorithm Formulation Involved in the YiNet.pdf` | Complete mathematical formulations for Virus2Herb and Formula Miner algorithms |
-| `TableS3_Influenza_Case_Studies.xlsx` | Influenza case study results (Tables S12–S17): herb rankings, formula similarities, co-regulatory targets, GO/KEGG enrichment |
+| `TableS3_Influenza_Case_Studies.xlsx` | Influenza case study results: herb rankings, formula similarities, co-regulatory targets, GO/KEGG enrichment |
 | `demo_Influenza Case Study Overview.docx` | Influenza case study methodology and overview documentation |
 | `formula_miner_demo_herb_name.tsv` | Demo input file: herb name list for Formula Miner (TSV format) |
 | `formula_miner_demo_TCMsymptom_name.tsv` | Demo input file: TCM symptom name list for Formula Miner (TSV format) |
