@@ -1,0 +1,148 @@
+Virus_ID,Virus_Name,Acronym,Alias,Rank,Order_infor,Family,Subfamily,Genus,Species,Genome_type,Related_Host
+YIVIRUS001,Adeno-associated virus,AAV,-,species,Parvovirales,Parvoviridae,-,Dependoparvovirus,-,ssDNA(+/-),human;vertebrates
+YIVIRUS002,Arvicola amphibius gammaherpesvirus,-,-,species,Herpesvirales,Orthoherpesviridae,Gammaherpesvirinae,Percavirus,-,dsDNA,vertebrates
+YIVIRUS003,Avian leukosis virus,ALV,-,species,Ortervirales,Retroviridae,Orthoretrovirinae,Alpharetrovirus,-,ssRNA-RT,vertebrates
+YIVIRUS004,Avian leukosis virus ev/J,ALV-J,Avian leukosis virus subgroup J,no rank,Ortervirales,Retroviridae,Orthoretrovirinae,Alpharetrovirus,Avian leukosis virus subgroup J,ssRNA-RT,vertebrates
+YIVIRUS005,Avian orthoavulavirus 1,NDV,Avian paramyxovirus 1; Newcastle disease virus,no rank,Mononegavirales,Paramyxoviridae,Avulavirinae,Orthoavulavirus,Orthoavulavirus javaense,ssRNA(-),vertebrates
+YIVIRUS006,Avihepatovirus A,DHV-1,Duck hepatitis A virus,species,Picornavirales,Picornaviridae,Paavivirinae,Avihepatovirus,-,ssRNA(+),vertebrates
+YIVIRUS007,Avipoxvirus,APV,-,genus,Chitovirales,Poxviridae,Chordopoxvirinae,-,-,dsDNA,birds
+YIVIRUS008,Bat coronavirus,BatCoV,-,species,Nidovirales,Coronaviridae,Coronavirinae,-,-,ssRNA(+),vertebrates
+YIVIRUS009,Betanodavirus sp.,NNV,Nervous necrosis virus,species,Nodamuvirales,Nodaviridae,-,Betanodavirus,-,dsRNA,vertebrates
+YIVIRUS010,Betapolyomavirus hominis,BKV,BK virus;Human polyomavirus 1;Polyomavirus hominis 1,species,Sepolyvirales,Polyomaviridae,-,Betapolyomavirus,-,dsDNA,human;vertebrates
+YIVIRUS011,Betapolyomavirus macacae,SV40,Macaca mulatta polyomavirus 1;Polyomavirus maccacae;Polyomavirus maccacae 1;Rhesus macaque polyomavirus;Simian virus 40;rhesus polyomavirus,species,Sepolyvirales,Polyomaviridae,-,Betapolyomavirus,Simian virus 40,dsDNA,human;vertebrates
+YIVIRUS012,Bocaparvovirus,BoV,Bocavirus,genus,Piccovirales,Parvoviridae,Parvovirinae,-,-,ssDNA(+/-),human;vertebrates
+YIVIRUS013,Bovine rotavirus,BRV,-,no rank,Reovirales,Sedoreoviridae,-,Rotavirus,Rotavirus A,dsRNA,human;vertebrates
+YIVIRUS014,Bovine viral diarrhea virus,BVDV;BVDV-1,Mucosal disease virus;Pestivirus type 1,no rank,Amarillovirales,Flaviviridae,-,Pestivirus,Pestivirus bovis,ssRNA(+),human;vertebrates
+YIVIRUS015,California encephalitis virus,CEV,-,no rank,Bunyavirales,Peribunyaviridae,Orthobunyavirinae,Orthobunyavirus,Orthobunyavirus encephalitidis,ssRNA(-),invertebrates
+YIVIRUS016,Callinectes sapidus reovirus,CsReoV,-,species,Reovirales,unclassified Reovirales,-,-,-,dsRNA,invertebrates
+YIVIRUS017,Canine hepacivirus,CHV,-,species,Amarillovirales,Flaviviridae,-,Hepacivirus,-,ssRNA(+),human;vertebrates
+YIVIRUS018,Canine rotavirus,CRV,-,no rank,Reovirales,Sedoreoviridae,-,Rotavirus,Rotavirus A,dsRNA,human;vertebrates
+YIVIRUS019,Chikungunya virus,CHIKV,-,species,Martellivirales,Togaviridae,-,Alphavirus,-,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS020,Colorado tick fever virus,CTFV,-,no rank,Reovirales,Spinareoviridae,-,Coltivirus,Colorado tick fever coltivirus,dsRNA,vertebrates
+YIVIRUS021,Coronavirus,CoV,-,no rank,Nidovirales,Coronaviridae,Orthocoronavirinae,-,-,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS022,Coxsackievirus,CV,-,species,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,-,ssRNA(+),human
+YIVIRUS023,Coxsackievirus A16,CVA16,Coxsackie A virus type 16;Coxsackie virus A-16;Human coxsackievirus A16;Human enterovirus CVA16,serotype,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,Enterovirus A,ssRNA(+),human;vertebrates
+YIVIRUS024,Coxsackievirus A24,CVA24,Coxsackievirus A-24;Human coxsackievirus A24;Human enterovirus CVA24,serotype,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,Enterovirus C,ssRNA(+),human;vertebrates
+YIVIRUS025,Cutthroat trout virus,CTV,-,no rank,Hepelivirales,Hepeviridae,Parahepevirinae,Piscihepevirus,Piscihepevirus heenan,ssRNA(+),vertebrates
+YIVIRUS026,Cytomegalovirus,CMV,-,genus,Herpesvirales,Orthoherpesviridae,Betaherpesvirinae,-,-,dsDNA,human;vertebrates
+YIVIRUS027,Dengue virus,DENV,-,no rank,Amarillovirales,Flaviviridae,-,Orthoflavivirus,Orthoflavivirus denguei,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS028,Eastern equine encephalitis virus,EEEV,Eastern equine encephalomyelitis virus,species,Martellivirales,Togaviridae,-,Alphavirus,-,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS029,Ebola virus,EBOV,Ebola,no rank,Mononegavirales,Filoviridae,-,Orthoebolavirus,Orthoebolavirus zairense,ssRNA(-),human;vertebrates
+YIVIRUS030,Echovirus,ECHO,-,species,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,-,ssRNA(+),human
+YIVIRUS031,Elephas maximus gammaherpesvirus,-,-,species,Herpesvirales,Orthoherpesviridae,Gammaherpesvirinae,Percavirus,-,dsDNA,vertebrates
+YIVIRUS032,Encephalomyocarditis virus,EMCV,-,no rank,Picornavirales,Picornaviridae,Caphthovirinae,Cardiovirus,Cardiovirus A,ssRNA(+),human;vertebrates
+YIVIRUS033,Enterovirus,-,Rhinovirus;Rhinoviruses;common cold viruses,genus,Picornavirales,Picornaviridae,Ensavirinae,-,-,ssRNA(+),human;vertebrates
+YIVIRUS034,Enterovirus A71,EV71,Enterovirus 71;Human enterovirus 71;Human enterovirus A71,serotype,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,Enterovirus A,ssRNA(+),human;vertebrates
+YIVIRUS035,Enterovirus C ,-,Poliomyelitis virus;Poliovirus;Enterovirus EV-C;Human enterovirus C,species,Picornavirales,Picornaviridae,Enterovirinae,Enterovirus,-,ssRNA(+),human;vertebrates
+YIVIRUS036,Enterovirus D70,EV70,Human enterovirus 70;Enterovirus 70,serotype,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,Enterovirus D,ssRNA(+),human
+YIVIRUS037,Eothenomys miletus hantavirus,-,-,no rank,Bunyavirales,Hantaviridae,Mammantavirinae,Orthohantavirus,Orthohantavirus luxiense,ssRNA(-),vertebrates
+YIVIRUS038,Equine rotavirus,-,-,species,Reovirales,Sedoreovirinae,-,Rotavirus,-,NA,vertebrates
+YIVIRUS039,Fowl adenovirus 4,FAdV-4,-,serotype,Rowavirales,Adenoviridae,-,Aviadenovirus,Fowl aviadenovirus C,dsDNA,vertebrates
+YIVIRUS040,Gallid alphaherpesvirus 2,GaHV-2;MDV,Gallid herpesvirus 2; Gallid herpesvirus type 2; Marek's disease virus type 1; Marek disease virus type 1,no rank,Herpesvirales,Orthoherpesviridae,Alphaherpesvirinae,Mardivirus,Mardivirus gallidalpha2,dsDNA,vertebrates
+YIVIRUS041,GB virus C,HGV;GBV-C,Hepatitis G virus,no rank,Amarillovirales,Flaviviridae,-,Pegivirus,Pegivirus hominis,ssRNA(+),human;vertebrates
+YIVIRUS042,H1N1 subtype,H1N1,-,serotype,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS043,H3N2 subtype,H3N2,-,serotype,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS044,H5N1 subtype,H5N1,-,serotype,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS045,H7N9 subtype ,H7N9,-,serotype,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS046,H9N2 subtype ,H9N2,-,serotype,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS047,Henipavirus hendraense,-,Hendra virus; Hendra henipavirus;Equine morbillivirus,species,Mononegavirales,Paramyxoviridae,Orthoparamyxovirinae,Henipavirus,-,ssRNA(-),human;vertebrates
+YIVIRUS048,Henipavirus nipahense,-,Nipah henipavirus; Nipah virus,species,Mononegavirales,Paramyxoviridae,Paramyxovirinae,Henipavirus,-,ssRNA(-),human;vertebrates
+YIVIRUS049,Hepacivirus hominis,HCV,Hepatitis C virus;Hepacivirus C,species,Amarillovirales,Flaviviridae,-,Hepacivirus,-,ssRNA(+),human;vertebrates
+YIVIRUS050,Hepatitis B virus,HBV,Human hepatitis B virus,species,Blubervirales,Hepadnaviridae,-,Orthohepadnavirus,-,dsDNA-RT,human;vertebrates
+YIVIRUS051,Hepatitis delta virus,HDV,Hepatitis D virus,species,-,Kolmioviridae,-,Deltavirus,-,ssRNA(-),human;vertebrates
+YIVIRUS052,Hepatitis E virus,HEV,-,species,Hepevirales,Hepeviridae,-,-,-,ssRNA(+),human;vertebrates
+YIVIRUS053,Hepatovirus A,HAV,Hepatitis A virus,species,Picornavirales,Picornaviridae,Heptrevirinae,Hepatovirus,-,ssRNA(+),human;vertebrates
+YIVIRUS054,Human adenovirus sp.,HAdV,Human adenovirus,species,Rowavirales,Adenoviridae,-,Mastadenovirus,-,dsDNA,human
+YIVIRUS055,Human alphaherpesvirus 1,HSV-1,Herpes simplex virus 1; Human herpesvirus 1,no rank,Herpesvirales,Orthoherpesviridae,Alphaherpesvirinae,Simplexvirus,Simplexvirus humanalpha1,dsDNA,human;vertebrates
+YIVIRUS056,Human alphaherpesvirus 2,HSV-2,Herpes simplex virus (type 2);Herpes simplex virus type 2;Human herpesvirus 2,no rank,Herpesvirales,Orthoherpesviridae,Alphaherpesvirinae,Simplexvirus,Simplexvirus humanalpha2,dsDNA,human;vertebrates
+YIVIRUS057,Human alphaherpesvirus 3,HHV-3;VZV,Varicella-zoster virus;Human herpes virus 3,no rank,Herpesvirales,Orthoherpesviridae,Alphaherpesvirinae,Varicellovirus,Varicellovirus humanalpha3,dsDNA,human
+YIVIRUS058,Human betaherpesvirus 5,HHV-5,Human cytomegalovirus,no rank,Herpesvirales,Orthoherpesviridae,Betaherpesvirinae,Cytomegalovirus,Cytomegalovirus humanbeta5,dsDNA,human
+YIVIRUS059,Human betaherpesvirus 7,HHV-7,Human herpesvirus 7;Herpes simplex virus 7,no rank,Herpesvirales,Orthoherpesviridae,Betaherpesvirinae,Roseolovirus,Roseolovirus humanbeta7,dsDNA,human
+YIVIRUS060,Human bocavirus 1,HBoV1,Human bocaparvovirus 1;Human bocavirus type 1,no rank,Piccovirales,Parvoviridae,Parvovirinae,Bocaparvovirus,Bocaparvovirus primate1,ssDNA(+/-),human;vertebrates
+YIVIRUS061,Human coronavirus 229E,HCoV-229E,Coronavirus 229E,species,Nidovirales,Coronaviridae,Orthocoronavirinae,Alphacoronavirus,-,ssRNA(+),human;vertebrates
+YIVIRUS062,Human enterovirus,-,-,species,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,-,ssRNA(+),human;vertebrates
+YIVIRUS063,Human gammaherpesvirus 4,EBV;HHV-4,Epstein-Barr virus;Human herpesvirus type 4,no rank,Herpesvirales,Orthoherpesviridae,Gammaherpesvirinae,Lymphocryptovirus,Lymphocryptovirus humangamma4,dsDNA,human;vertebrates
+YIVIRUS064,Human gammaherpesvirus 8,HHV8;KSHV,Kaposi's sarcoma-associated herpesvirus;Human herpesvirus 8,no rank,Herpesvirales,Orthoherpesviridae,Gammaherpesvirinae,Rhadinovirus,Rhadinovirus humangamma8,dsDNA,human;vertebrates
+YIVIRUS065,Human herpesvirus 6,HHV-6,Herpesvirus type 6,species,Herpesvirales,Orthoherpesviridae,Betaherpesvirinae,Roseolovirus,-,dsDNA,human;vertebrates
+YIVIRUS066,Human immunodeficiency virus,HIV,-,species,Ortervirales,Retroviridae,Orthoretrovirinae,Lentivirus,-,ssRNA-RT,human
+YIVIRUS067,Human immunodeficiency virus 1,HIV-1,Human immunodeficiency virus type 1,species,Ortervirales,Retroviridae,Orthoretrovirinae,Lentivirus,-,ssRNA-RT,human;vertebrates
+YIVIRUS068,Human immunodeficiency virus 2,HIV-2,Human immunodeficiency virus type 2,species,Ortervirales,Retroviridae,Orthoretrovirinae,Lentivirus,-,ssRNA-RT,human
+YIVIRUS069,Human Metapneumovirus,HMPV,-,no rank,Mononegavirales,Pneumoviridae,-,Metapneumovirus,Metapneumovirus hominis,ssRNA(-),human;vertebrates
+YIVIRUS070,Human orthorubulavirus 2,HPIV-2;HPIV2;PIV-2,Human parainfluenza 2 virus;Human rubulavirus 2,no rank,Mononegavirales,Paramyxoviridae,Rubulavirinae,Orthorubulavirus,Orthorubulavirus laryngotracheitidis,ssRNA(-),human;vertebrates
+YIVIRUS071,Human orthorubulavirus 4,HPIV4,Human parainfluenza virus 4;Human parainfluenza virus type 4;Parainfluenza virus type 4,no rank,Mononegavirales,Paramyxoviridae,Rubulavirinae,Orthorubulavirus,Orthorubulavirus laryngotracheitidis,ssRNA(-),human
+YIVIRUS072,Human papillomavirus,HPV,Human Papilloma Virus,species,Zurhausenvirales,Papillomaviridae,-,-,-,dsDNA,human
+YIVIRUS073,Human parvovirus B19,PVB19,Parvovirus B19;Erythrovirus B19;Human erythrovirus B19,no rank,Piccovirales,Parvoviridae,Parvovirinae,Erythroparvovirus,Erythroparvovirus primate1,ssDNA(+/-),human;vertebrates
+YIVIRUS074,Human respirovirus 1,HPIV-1;HPIV1,Human parainfluenza 1 virus;Human parainfluenza virus 1;Human parainfluenza virus type 1;Parainfluenza virus type 1,no rank,Mononegavirales,Paramyxoviridae,Orthoparamyxovirinae,Respirovirus,Respirovirus laryngotracheitidis,ssRNA(-),human;vertebrates
+YIVIRUS075,Human respirovirus 3,HPIV-3;HPIV3,Human parainfluenza 3 virus;Human parainfluenza virus 3;Human parainfluenza virus type 3;Parainfluenza virus type 3,no rank,Mononegavirales,Paramyxoviridae,Orthoparamyxovirinae,Respirovirus,Respirovirus pneumoniae,ssRNA(-),human;vertebrates
+YIVIRUS076,Human rhinovirus sp.,HRV,Human rhinovirus,species,Picornavirales,Picornaviridae,Ensavirinae,Enterovirus,-,ssRNA(+),human
+YIVIRUS077,Human T-cell leukemia virus type I,HTLV-1,Human T lymphotropic virus 1;Human T-cell lymphotropic virus type 1,no rank,Ortervirales,Retroviridae,Orthoretrovirinae,Deltaretrovirus,Primate T-lymphotropic virus 1,ssRNA-RT,human;vertebrates
+YIVIRUS078,Human T-lymphotropic virus 2,HTLV-2,Human T lymphotropic virus 2;Human T-Cell leukemia virus type 2,no rank,Ortervirales,Retroviridae,Orthoretrovirinae,Deltaretrovirus,Primate T-lymphotropic virus 2,ssRNA-RT,human;vertebrates
+YIVIRUS079,Infectious bursal disease virus,IBDV,Avian infectious bursal disease virus;Gumboro virus,no rank,-,Birnaviridae,-,Avibirnavirus,Avibirnavirus gumboroense,dsRNA,human;vertebrates
+YIVIRUS080,Influenza A virus,FLUAV,Human Influenza A Virus,no rank,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS081,Influenza B virus,FLUBV,Influenza virus type B,no rank,Orthomyxovirales,Orthomyxoviridae,-,Betainfluenzavirus,Betainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS082,Influenza C virus,FLUCV,Influenza virus type C,no rank,Orthomyxovirales,Orthomyxoviridae,-,Gammainfluenzavirus,Gammainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS083,Japanese encephalitis virus,JEV,Japanese encephalitis virus JE,no rank,Amarillovirales,Flaviviridae,-,Orthoflavivirus,Orthoflavivirus japonicum,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS084,JC polyomavirus,JCPyV,JC virus;Human polyomavirus (type JC),no rank,Sepolyvirales,Polyomaviridae,Betapolyomavirus,Polyomavirus,Betapolyomavirus secuhominis,dsDNA,human
+YIVIRUS085,Lapine rotavirus,-,-,no rank,Reovirales,Sedoreoviridae,-,Rotavirus,Rotavirus A,dsRNA,human;vertebrates
+YIVIRUS086,Ljungan virus,-,-,no rank,Picornavirales,Picornaviridae,Paavivirinae,Parechovirus,Parechovirus B,ssRNA(+),vertebrates
+YIVIRUS087,Lyssavirus rabies,RABV,Rabies virus;Rabies lyssavirus,species,Mononegavirales,Rhabdoviridae,Alpharhabdovirinae,Lyssavirus,-,ssRNA(-),human;vertebrates
+YIVIRUS088,Mammarenavirus choriomeningitidis,LCMV,Lymphocytic choriomeningitis virus;Lymphocytic choriomeningitis mammarenavirus,species,Bunyavirales,Arenaviridae,-,Mammarenavirus,-,ssRNA(+/-),human;vertebrates
+YIVIRUS089,Mammarenavirus lassaense,-,Lassa virus;Lassa mammarenavirus,species,Bunyavirales,Arenaviridae,-,Mammarenavirus,-,ssRNA(+/-),human;vertebrates
+YIVIRUS090,Measles morbillivirus,MeV,Rubeola virus; Measles virus,no rank,Mononegavirales,Paramyxoviridae,Orthoparamyxovirinae,Morbillivirus,Morbillivirus hominis,ssRNA(-),human;vertebrates
+YIVIRUS091,Merkel cell polyomavirus,MCPyV,-,no rank,Sepolyvirales,Polyomaviridae,-,Alphapolyomavirus,Alphapolyomavirus quintihominis,dsDNA,human
+YIVIRUS092,Middle East respiratory syndrome-related coronavirus,MERS-CoV;MERS,MERS coronavirus;Middle East respiratory syndrome coronavirus,species,Nidovirales,Coronaviridae,Orthocoronavirinae,Betacoronavirus,-,ssRNA(+),human;vertebrates
+YIVIRUS093,Molluscum contagiosum virus,MOCV,-,species,Chitovirales,Poxviridae,Chordopoxvirinae,Molluscipoxvirus,-,dsDNA,human;vertebrates
+YIVIRUS094,Monkeypox virus,-,monkey pox virus,species,Chitovirales,Poxviridae,Chordopoxvirinae,Orthopoxvirus,-,dsDNA,human;vertebrates
+YIVIRUS095,Mumps orthorubulavirus ,-,Mumps virus; Mumps rubulavirus,no rank,Mononegavirales,Paramyxoviridae,Rubulavirinae,Orthorubulavirus,Orthorubulavirus parotitidis,ssRNA(-),human;vertebrates
+YIVIRUS096,Murid betaherpesvirus 1,MCMV,Mouse cytomegalovirus 1; Murid herpesvirus 1; murine cytomegalovirus ,no rank,Herpesvirales,Orthoherpesviridae,Betaherpesvirinae,Muromegalovirus,Muromegalovirus muridbeta1,dsDNA,vertebrates
+YIVIRUS097,Murid gammaherpesvirus 4 ,MuHV-4,Murine gammaherpesvirus 68; Murine herpesvirus 68,no rank,Herpesvirales,Orthoherpesviridae,Gammaherpesvirinae,Rhadinovirus,Rhadinovirus muridgamma4,dsDNA,vertebrates
+YIVIRUS098,Murine norovirus,MNV,-,no rank,Picornavirales,Caliciviridae,-,Norovirus,Norwalk virus,ssRNA(+),human;vertebrates
+YIVIRUS099,Norovirus,NoV,Norwalk-like viruses,genus,Picornavirales,Caliciviridae,-,-,-,ssRNA(+),human;vertebrates
+YIVIRUS100,Orf virus,OV,Contagious pustular dermatitis virus,species,Chitovirales,Poxviridae,Chordopoxvirinae,Parapoxvirus,-,dsDNA,human;vertebrates
+YIVIRUS101,Orthohantavirus,-,Hantavirus,genus,Bunyavirales,Hantaviridae,Mammantavirinae,-,-,ssRNA(-),human;vertebrates
+YIVIRUS102,Orthomarburgvirus marburgense,MBG,Marburg marburgvirus; Lake Victoria marburgvirus; Marburg virus,species,Mononegavirales,Filoviridae,-,Orthomarburgvirus,-,ssRNA(-),human;vertebrates
+YIVIRUS103,Parechovirus A,HPeV,Human parechovirus,species,Picornavirales,Picornaviridae,Paavivirinae,Parechovirus,-,ssRNA(+),human;vertebrates
+YIVIRUS104,Phlebovirus,-,Phleboviruses,genus,Bunyavirales,Phenuiviridae,-,-,-,ssRNA(-),human;vertebrates
+YIVIRUS105,Polyomavirus sp.,PyV,Polyomavirus,species,Sepolyvirales,Polyomaviridae,-,-,-,dsDNA,vertebrates
+YIVIRUS106,Porcine circovirus 2,PCV2,Porcine circovirus type 2,no rank,Cirlivirales,Circoviridae,-,Circovirus,Circovirus porcine2,ssDNA(+/-),human;vertebrates
+YIVIRUS107,Porcine kobuvirus,PKV,Pig Kobuvirus isolates,no rank,Picornavirales,Picornaviridae,Kodimesavirinae,Kobuvirus,Aichivirus C,ssRNA(+),vertebrates
+YIVIRUS108,Porcine reproductive and respiratory syndrome virus,PRRSV,Porcine respiratory and reproductive syndrome virus,no rank,Nidovirales,Arteriviridae,Variarterivirinae,Betaarterivirus,Betaarterivirus suid 2,ssRNA(+),vertebrates
+YIVIRUS109,Porcine rotavirus,-,-,no rank,Reovirales,Sedoreoviridae,-,Rotavirus,Rotavirus C,dsRNA,human;vertebrates
+YIVIRUS110,Rabbit rotavirus,RRV,-,no rank,Reovirales,Sedoreoviridae,-,Rotavirus,Rotavirus A,dsRNA,human;vertebrates
+YIVIRUS111,Recombinant HCV viruses,rHCV,-,no rank,Amarillovirales,Flaviviridae,-,Hepacivirus,Hepacivirus hominis,ssRNA(+),human;vertebrates
+YIVIRUS112,Reovirus sp.,ReoV,Reovirus,species,Reovirales,-,-,-,-,dsRNA,human;vertebrates
+YIVIRUS113,Respiratory syncytial virus,RSV,respiratory syncytial virus RS;respiratory syncytial virus RS virus,no rank,Mononegavirales,Pneumoviridae,-,Orthopneumovirus,Orthopneumovirus bovis,ssRNA(-),human;vertebrates
+YIVIRUS114,Respirovirus muris,SeV,Sendai virus;Murine respirovirus;murine parainfluenza virus 1,species,Mononegavirales,Paramyxoviridae,Orthoparamyxovirinae,Respirovirus,-,ssRNA(-),vertebrates
+YIVIRUS115,Rift Valley fever virus,RVFV,-,no rank,Bunyavirales,Phenuiviridae,-,Phlebovirus,Phlebovirus riftense,ssRNA(+/-),human; invertebrates; vertebrates
+YIVIRUS116,Rocky Mountain bat coronavirus,RMBCV,-,no rank,Nidovirales,Coronaviridae,Orthocoronavirinae,Alphacoronavirus,unclassified Alphacoronavirus,ssRNA(+),vertebrates
+YIVIRUS117,Rotavirus,RotaV,-,genus,Reovirales,Sedoreoviridae,-,-,-,dsRNA,human; invertebrates; vertebrates
+YIVIRUS118,Rubella virus,RuV,-,no rank,Hepelivirales,Matonaviridae,-,Rubivirus,Rubivirus rubellae,ssRNA(+),human
+YIVIRUS119,Saint Louis encephalitis virus,SLEV,St. Louis encephalitis virus,no rank,Amarillovirales,Flaviviridae,-,Orthoflavivirus,Orthoflavivirus louisense,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS120,Salmonid alphavirus subtype 3,SAV3,-,no rank,Martellivirales,Togaviridae,-,Alphavirus,Salmon pancreas disease virus,ssRNA(+),vertebrates
+YIVIRUS121,Sandfly fever Sicilian virus,SFV,Sandfly fever virus;Sicilian sandfly fever virus,no rank,Bunyavirales,Phenuiviridae,-,Phlebovirus,Phlebovirus siciliaense,ssRNA(-),human;invertebrates
+YIVIRUS122,Sapelovirus A,PSV,Porcine sapelovirus;Porcine enterovirus A,species,Picornavirales,Picornaviridae,Ensavirinae,Sapelovirus,-,ssRNA(+),vertebrates
+YIVIRUS123,Sapelovirus B,SSV,Simian sapelovirus,species,Picornavirales,Picornaviridae,Enterovirinae,Sapelovirus,-,ssRNA(+),vertebrates
+YIVIRUS124,Sapovirus,SaV,Sapporo-like viruses,genus,Picornavirales,Caliciviridae,-,-,-,ssRNA(+),human
+YIVIRUS125,Semliki Forest virus,SFV,-,species,Martellivirales,Togaviridae,-,Alphavirus,-,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS126,Serra Norte virus,SNV,-,no rank,Bunyavirales,Phenuiviridae,-,Phlebovirus,Phlebovirus candiruense,ssRNA(+/-),human; invertebrates; vertebrates
+YIVIRUS127,Severe acute respiratory syndrome coronavirus,SARS-CoV,SARS coronavirus,no rank,Nidovirales,Coronaviridae,Orthocoronavirinae,Betacoronavirus,Severe acute respiratory syndrome-related coronavirus,ssRNA(+),human;vertebrates
+YIVIRUS128,Severe acute respiratory syndrome coronavirus 2,SARS-CoV-2,COVID-19 virus ,no rank,Nidovirales,Coronaviridae,Orthocoronavirinae,Betacoronavirus,Severe acute respiratory syndrome-related coronavirus,ssRNA(+),human;vertebrates
+YIVIRUS129,Severe fever with thrombocytopenia syndrome virus,SFTSV,SFTS bunyavirus;SFTS virus;Severe fever with thrombocytopenia syndrome bunyavirus,no rank,Bunyavirales,Phenuiviridae,-,Bandavirus,Bandavirus dabieense,ssRNA(+/-),human; invertebrates; vertebrates
+YIVIRUS130,Simian immunodeficiency virus,CIV;SIV,Chimpanzee immunodeficiency virus;simian immunodeficiency virus SIV,species,Ortervirales,Retroviridae,Orthoretrovirinae,Lentivirus,-,ssRNA-RT,human;vertebrates
+YIVIRUS131,Sindbis virus,SINV,-,species,Martellivirales,Togaviridae,-,Alphavirus,-,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS132,Sorex araneus betaherpesvirus,SaBV,-,species,Herpesvirales,Orthoherpesviridae,Betaherpesvirinae,-,-,dsDNA,vertebrates
+YIVIRUS133,Sorex minutus betaherpesvirus,SmBV,-,species,Herpesvirales,Orthoherpesviridae,Betaherpesvirinae,-,-,dsDNA,vertebrates
+YIVIRUS134,Spodoptera litura nucleopolyhedrovirus,SlNPV,Prodenia litura nucleopolyhedrovirus;Spodoptera litura NPV;Spodoptera litura nuclear polyhedrosis virus,no rank,Lefavirales,Baculoviridae,-,Alphabaculovirus,Alphabaculovirus spliturae,dsDNA,vertebrates
+YIVIRUS135,Suid alphaherpesvirus 1,PRV,Pseudorabies virus;Alphaherpesvirus pseudorabies virus PRV;Aujeszky's disease virus;Pseudorabies Virus;Suid herpesvirus 1;Suid herpesvirus type 1,no rank,Herpesvirales,Orthoherpesviridae,Alphaherpesvirinae,Varicellovirus,Varicellovirus suidalpha1,dsDNA,human;vertebrates
+YIVIRUS136,Theiler's encephalomyelitis virus,TMEV,Murine poliovirus;Theiler murine encephalomyelitis virus;Theiler's murine encephalomyelitis virus;Theiler's murine encephalomyelitis virus TMEV,no rank,Picornavirales,Picornaviridae,Cardiovirinae,Cardiovirus,Cardiovirus B,ssRNA(+),human;vertebrates
+YIVIRUS137,Variola virus,VARV,smallpox virus,species,Chitovirales,Poxviridae,Chordopoxvirinae,Orthopoxvirus,-,dsDNA,human
+YIVIRUS138,Vesicular stomatitis virus,VSV,-,species,Mononegavirales,Rhabdoviridae,Alpharhabdovirinae,Vesiculovirus,unclassified Vesiculovirus,ssRNA(-),invertebrates; vertebrates
+YIVIRUS139,Visna-maedi virus,VMV,Maedi visna virus;Maedi-Visna virus;Maedi/Visna virus;Visna lentivirus;Visna virus;Visna/maedi virus,species,Retrovirales,Retroviridae,Orthoretrovirinae,Lentivirus,-,ssRNA-RT,vertebrates
+YIVIRUS140,West Nile virus,WNV,-,no rank,Amarillovirales,Flaviviridae,Orthoflavivirus,Flavivirus,Orthoflavivirus nilense,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS141,Western equine encephalitis virus,WEEV,-,species,Martellivirales,Togaviridae,-,Alphavirus,-,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS142,Woodchuck hepatitis virus,WHV,-,species,Blubervirales,Hepadnaviridae,-,Orthohepadnavirus,-,dsDNA-RT,vertebrates
+YIVIRUS143,Yellow fever virus,YFV,Flavivirus febricis,no rank,Amarillovirales,Flaviviridae,-,Orthoflavivirus,Orthoflavivirus flavi,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS144,Zika virus,ZIKV,-,no rank,Amarillovirales,Flaviviridae,-,Orthoflavivirus,Orthoflavivirus zikaense,ssRNA(+),human; invertebrates; vertebrates
+YIVIRUS145,H5N3 subtype,-,-,serotype,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS146,H6N2 subtype,-,-,serotype,Articulavirales,Orthomyxoviridae,-,Alphainfluenzavirus,Alphainfluenzavirus influenzae,ssRNA(-),human;vertebrates
+YIVIRUS147,Saimiriine gammaherpesvirus 2,-,Herpesvirus saimiri;Herpesvirus saimiri 2;Saimiriine herpesvirus 2,no rank,Herpesvirales,Orthoherpesviridae,Gammaherpesvirinae,Rhadinovirus,Rhadinovirus saimiriinegamma2,dsDNA,vertebrates

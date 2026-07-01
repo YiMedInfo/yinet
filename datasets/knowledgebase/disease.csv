@@ -1,0 +1,52 @@
+Disease_ID,Disease_Name,Alias,Related_Virus,Related_Virus_ID
+YIDIS0001,Acquired Immunodeficiency Syndrome,AIDS; Acquired Immune Deficiency; Acquired Immune Deficiency Syndrome; Acquired Immunodeficiency; Acquired Immunodeficiency Due to Protein Loss ,Human immunodeficiency virus; Human immunodeficiency virus 1; Human immunodeficiency virus 2,YIVIRUS066; YIVIRUS067; YIVIRUS068
+YIDIS0002,Acute Hemorrhagic Conjunctivitis,"Viral Conjunctivitis; Viral Conjunctiva Disorder; Conjunctivitis, Acute Hemorrhagic; Viral Conjunctivitis Nos; Epidemic Hemorrhagic Conjunctivitis",Enterovirus D70; Coxsackievirus A24,YIVIRUS036; YIVIRUS024
+YIDIS0003,Adenovirus Infections,-,Human adenovirus sp.,YIVIRUS054
+YIDIS0004,Avian Influenza Virus Infections in Humans,Bird Flu; Avian Flu; Avian Influenza; Influenza in Birds,H9N2 subtype;H7N9 subtype,YIVIRUS046;YIVIRUS045
+YIDIS0005,Chickenpox,Varicella; Varicella Nos,Human alphaherpesvirus 3,YIVIRUS057
+YIDIS0006,Chikungunya Fever,Chikungunya; Chikungunya Haemorrhagic Fever; Chikungunya Mosquito-Borne Viral Fever; Chikungunya Viral Disease,Chikungunya virus,YIVIRUS019
+YIDIS0007,COVID-19,Coronavirus Disease 2019,Severe acute respiratory syndrome coronavirus 2,YIVIRUS128
+YIDIS0008,Coxsackievirus Infection,Coxsachie Virus Infection ,Coxsackievirus,YIVIRUS022
+YIDIS0009,Cytomegalovirus Infection,Human Cytomegalovirus Infection,Cytomegalovirus,YIVIRUS026
+YIDIS0010,Dengue Fever,Dengue Disease; Dengue;  Dengue Virus Infection ,Dengue virus,YIVIRUS027
+YIDIS0011,Ebola Virus Disease,"Ebola Hemorrhagic Fever; Ebola Virus Haemorrhagic Fever; Hemorrhagic Fever, Ebola; Ebola Haemorrhagic Fever",Ebola virus,YIVIRUS029
+YIDIS0012,Epidemic Encephalitis B,"Japanese Encephalitis; Japanese B Encephalitis; Japanese Encephalitis Virus Disease; Encephalitis, Japanese",Japanese encephalitis virus,YIVIRUS083
+YIDIS0013,H1N1 Flu,Influenza Due to Influenza a Virus Subtype H1n1; Swine Influenza,H1N1 subtype,YIVIRUS042
+YIDIS0014,H7N9 Avian Influenza Virus Infection in Humans,-,H7N9 subtype,YIVIRUS045
+YIDIS0015,"Hand, Foot and Mouth Disease","HFMD; Hand, Foot and Mouth Disease",Coxsackievirus A16; Enterovirus 71,YIVIRUS023; YIVIRUS034
+YIDIS0016,Hemorrhagic Fever with Renal Syndrome,Hantavirus Pulmonary Syndrome; HPS; HFRS; Hantavirus Hemorrhagic Fever with Renal Syndrome; Hemorrhagic Nephrosonephritis; Puumala Virus Nephropathy,Orthohantavirus,YIVIRUS101
+YIDIS0017,Hendra Virus Infection,-,Henipavirus hendraense,YIVIRUS047
+YIDIS0018,Hepatitis A,"Viral Hepatitis, Type a; Viral Hepatitis a",Hepatovirus A,YIVIRUS053
+YIDIS0019,Hepatitis B,"Hepatitis B Infection; Hepatitis B, Chronic; Chronic Hepatitis B; Hepatitis B Chronic",Hepatitis B virus,YIVIRUS050
+YIDIS0020,Hepatitis C,"Hepatitis C Infection; Hepatitis C, Chronic; Chronic Hepatitis C; Hepatitis C Chronic; Chronic Type C Viral Hepatitis; Viral Hepatitis C",Hepacivirus hominis,YIVIRUS049
+YIDIS0021,Hepatitis D,Hepatitis Delta; Hepatitis D Infection; Delta Hepatitis; Hepatitis D Virus,Hepatitis delta virus,YIVIRUS051
+YIDIS0022,Hepatitis E,-,Hepatitis E virus,YIVIRUS052
+YIDIS0023,Herpes Simplex,Herpes Simplex Infections; Herpesvirus Hominis Disease; Herpesviral Infection Due to Herpes Simplex; Herpes Simplex Disease; Infections Due to Simplex Virus,Human alphaherpesvirus 1;Human alphaherpesvirus 2,YIVIRUS055; YIVIRUS056
+YIDIS0024,Human Metapneumovirus Infection,Human Metapenu-movirus Infection,Human Metapneumovirus,YIVIRUS069
+YIDIS0025,Human Papillomavirus Infection,HPV; Human Papilloma Virus Infection; Papillomavirus Infections,Human papillomaviruses,YIVIRUS072
+YIDIS0026,Human Respiratory Syncytial Virus Infection,Respiratory Syncytial Virus Infectious Disease; Respiratory Syncytial Virus Infections; Respiratory Syncytial Virus Infection,Respiratory syncytial virus,YIVIRUS113
+YIDIS0027,Infectious Mononucleosis,Mono; Glandular Fever; Epstein-Barr Virus Infectious Disease; Epstein-Barr Virus Infections; EBV Infection,Human gammaherpesvirus 4,YIVIRUS063
+YIDIS0028,Influenza,"Flu; Influenza with Non-Respiratory Manifestation; Influenza with Other Manifestations; Seasonal Influenza, Virus Identified; Influenza, Human",Influenza A virus; Influenza B virus; Influenza C virus,YIVIRUS080; YIVIRUS081; YIVIRUS082
+YIDIS0029,Lassa Fever,Lassa Hemorrhagic Fever,Mammarenavirus lassaense,YIVIRUS089
+YIDIS0030,Marburg Virus Disease,Marburg Hemorrhagic Fever; Green Monkey Disease; Marburg Haemorrhagic Fever; Marburg Disease,Marburg virus,YIVIRUS102
+YIDIS0031,Measles,Morbilli; Measles Nos; Koplik Spots; Rubeola,Measles morbillivirus,YIVIRUS090
+YIDIS0032,Middle East Respiratory Syndrome,MERS,Middle East respiratory syndrome-related coronavirus,YIVIRUS092
+YIDIS0033,Molluscum Contagiosum,Molluscum Verrucosum; Water Warts,Molluscum contagiosum virus,YIVIRUS093
+YIDIS0034,Monkeypox,Mpox; Monkeypox Virus Infections ,Monkeypox virus,YIVIRUS094
+YIDIS0035,Mumps,Parotitis Due to Mumps Virus; Epidemic Parotitis; Infectious Parotitis; Mumps Nos,Mumps virus,YIVIRUS095
+YIDIS0036,Nipah Virus Encephalitis,-,Nipah virus,YIVIRUS048
+YIDIS0037,Parainfluenza Virus Infections,-,Human orthorubulavirus 2; Human orthorubulavirus 4; Human respirovirus 1; Human respirovirus 3,YIVIRUS070; YIVIRUS071; YIVIRUS074; YIVIRUS075
+YIDIS0038,Poliomyelitis,Polio; Infantile Paralysis ,Enterovirus C ,YIVIRUS035
+YIDIS0039,Rabies,Lyssa; Hydrophobia; St Hubert Disease,Lyssavirus rabies,YIVIRUS087
+YIDIS0040,Rhinovirus infection,Common cold (as one of the causes),Human rhinovirus sp.,YIVIRUS076
+YIDIS0041,Rift Valley Fever,RVF,Rift Valley Fever virus,YIVIRUS115
+YIDIS0042,Rubella,German measles; Rubella Nos; Three-Day Measles,Rubella virus,YIVIRUS118
+YIDIS0043,Severe Acute Respiratory Syndrome,SARS,Severe acute respiratory syndrome coronavirus,YIVIRUS127
+YIDIS0044,Severe Fever with Thrombocytopenia Syndrome,SFTS,Severe fever with thrombocytopenia syndrome virus,YIVIRUS129
+YIDIS0045,Shingles,Herpes Zoster; Herpes Zoster Disease; Zoster; Herpes Zona; Herpes Zoster of Skin and Mucous Membranes; Zona Zoster; Zoster with Nervous System Involvement; Zoster Nos,Human alphaherpesvirus 3,YIVIRUS057
+YIDIS0046,Viral Hepatitis,Human Viral Hepatitis,Hepatovirus A; Hepatitis B virus; Hepacivirus hominis; Hepatitis delta virus; Hepatitis E virus; GB virus C,YIVIRUS053; YIVIRUS050; YIVIRUS049; YIVIRUS051; YIVIRUS052; YIVIRUS041
+YIDIS0047,Viral Infectious Diarrhea,Rotavirus infection,Rotavirus; Various viruses causing gastrointestinal infections,YIVIRUS117
+YIDIS0048,West Nile Virus Disease,"West Nile Encephalitis; West Nile Encephalopathy; West Nile Fever; West Nile Virus, Susceptibility to; Encephalitis, West Nile Fever; West Nile Viral Infection ",West Nile virus,YIVIRUS140
+YIDIS0049,Western Equine Encephalitis,"Western Equine Encephalomyelitis; Encephalomyelitis, Western Equine; Western Equine Encephalitis Virus Infection",Western Equine Encephalitis virus,YIVIRUS141
+YIDIS0050,Yellow Fever,Urban Yellow Fever; Sylvatic Yellow Fever; Jungle Yellow Fever ,Yellow Fever virus,YIVIRUS143
+YIDIS0051,Zika Virus Disease,"Zika Virus Infection; Zika Fever; Mosquito-Borne Viral Fever, Zika; Zika Virus Fever",Zika virus,YIVIRUS144
