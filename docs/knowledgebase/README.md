@@ -47,14 +47,3 @@ The actual metadata tables for the Knowledge Base are located in `datasets/knowl
 | Formula | `formula.xlsx` | 4,544 formulas with Chinese/pinyin/full names and formula IDs |
 | Ingredient | `ingredient.txt` | 44,537 ingredients with molecular formula, SMILES, OB scores, and cross-database IDs |
 
-## Data Provenance
-
-- **Herbs & Ingredients**: Primary source HERB 2.0 (Gao et al., *Nucleic Acids Research* 2025); cross-referencing and manual verification applied
-- **Formulas**: 476 ancient texts, *Dictionary of Traditional Chinese Medicine Formulas*, *Pharmacopoeia of the People's Republic of China*, official guidelines
-- **Disease Targets**: Integration from 5 databases (DisGeNET, MalaCards, OpenTargets, TTD, PharmGKB) via a 7-step pipeline
-
-## Standardization Notes
-
-- Herb names retained in Chinese with pinyin for international accessibility; standardized against Pharmacopoeia
-- Disease names manually harmonized; associated viruses, host genes, and intervention information integrated
-- Gene symbols unified to uppercase human gene symbols; cross-species mapping via BioMart + NCBI Homologene

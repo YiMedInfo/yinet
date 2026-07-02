@@ -112,12 +112,6 @@ This directory contains metadata tables for the YiNet **Knowledge Base** module,
 | `DrugBank_id` | DrugBank identifier | — |
 | `HERB_id` | HERB database identifier | HBIN000001 |
 
-## Data Provenance
-
-- **Herbs & Ingredients**: Primary source HERB 2.0 (Gao et al., *Nucleic Acids Research* 2025); cross-referencing and manual verification applied
-- **Formulas**: 476 ancient texts, *Dictionary of Traditional Chinese Medicine Formulas*, *Pharmacopoeia of the People's Republic of China*, official guidelines
-- **Disease Targets**: Integration from 5 databases (DisGeNET, MalaCards, OpenTargets, TTD, PharmGKB) via a 7-step pipeline
-
 ## Standardization Notes
 
 - Herb names retained in Chinese with pinyin for international accessibility; standardized against Pharmacopoeia

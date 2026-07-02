@@ -39,12 +39,8 @@ This directory contains documentation related to the YiNet **Data Repository** m
 |--------|-------|--------|
 | Ancient epidemic records | 514 | Antiquity–late Qing |
 | Modern epidemic records | 1,492 | 20th century–present |
-| COVID-19 records | 553 | 2020–2022 |
+| COVID-19 records | 561| 2020–2022 |
 | **Total after deduplication** | **2,567** | — |
-
-**Inclusion criteria**: Definite epidemic diagnosis; ≥3 core elements (demographics, symptoms, syndrome, prescription, outcome); authoritative sources only.
-
-**QC workflow**: Two-tier "manual verification—expert final review" protocol.
 
 ### 3. TCM Clinical Studies
 
@@ -88,10 +84,3 @@ The TCM epidemic literature metadata specification (`TableS2_TCM_Metadata_Specif
 4. Efficacy and safety evaluation
 5. Literature quality and credibility assessment
 6. Data identification and interoperability
-
-## Data Quality Notes
-
-- **Transcriptomics**: ~75% of bulk tasks have raw integer counts; DESeq2 used in ~75% of tasks; 98 unique platforms across all tasks
-- **Clinical cases**: Two-tier "manual verification—expert final review" protocol applied
-- **Cross-study comparability**: Rated as high (raw counts, same GPL, consistent design), moderate (processed counts, matched platform), or no (unavailable format)
-- **Species coverage**: *Homo sapiens* (~60%), *Mus musculus* (~19%), *Mesocricetus auratus* (~7%), *Macaca* (~6%), plus ferret, pig, chicken, rat, mosquito, bat, etc.
